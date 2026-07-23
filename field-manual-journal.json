@@ -1,0 +1,17 @@
+[
+  {
+    "text": "Sample: vendor delivers on time",
+    "conf": 80,
+    "outcome": "correct"
+  },
+  {
+    "text": "Sample: feature ships without rollback",
+    "conf": 65,
+    "outcome": "correct"
+  },
+  {
+    "text": "Sample: forecast is within 5%",
+    "conf": 90,
+    "outcome": "incorrect"
+  }
+]
